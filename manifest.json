@@ -1,0 +1,10 @@
+{
+  "name": "Pro Evolution Water Polo 26",
+  "short_name": "PEWP 26",
+  "description": "16-Bit Isometric High School Water Polo \u2014 Cen Cal Edition",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b101b",
+  "theme_color": "#0b101b"
+}
